@@ -3,6 +3,8 @@ packages:
   - "jobs/*"
   - "packages/*"
 
+strictPeerDependencies: true
+
 allowBuilds:
   esbuild: true
 
