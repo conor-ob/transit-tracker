@@ -3,7 +3,7 @@
 services:
   # Trip Updates are disposable, so no volume
   redis:
-    image: redis:8-alpine
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
     container_name: transit-tracker-redis
     ports:
       - "6379:6379"

@@ -1,7 +1,7 @@
 # https://fintlabs.medium.com/optimized-multi-stage-docker-builds-with-turborepo-and-pnpm-for-nodejs-microservices-in-a-monorepo-c686fdcf051f
 
 # Base Alpine image
-FROM node:26-alpine AS alpine
+FROM node:26.13.1-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS alpine
 RUN apk add --no-cache libc6-compat
 
 # Setup pnpm and turbo
@@ -38,7 +38,7 @@ ARG SERVER_URL
 RUN turbo build --filter=@transit-tracker/web
 
 # Static files served by Caddy, which also proxies /api to the server
-FROM caddy:2-alpine AS runner
+FROM caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 AS runner
 
 COPY --from=builder /app/apps/web/dist /srv
 COPY apps/web/Caddyfile /etc/caddy/Caddyfile
