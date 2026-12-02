@@ -21,7 +21,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@total-typescript/tsconfig": "catalog:",
     "@types/node": "catalog:",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.1",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "dotenv": "catalog:",
