@@ -196,7 +196,7 @@ catalogs:
       specifier: ^11.31.3
       version: 11.32.2
     '@types/node':
-      specifier: ^26.6.7
+      specifier: ^26.6.10
       version: 26.6.11
     dotenv:
       specifier: ^18.0.10
