@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@fastify/rate-limit": "^11.3.0",
-    "@fastify/websocket": "^11.3.7",
+    "@fastify/websocket": "^11.3.8",
     "@mgcrea/fastify-request-logger": "^1.9.1",
     "@mgcrea/pino-pretty-compact": "^1.6.0",
     "@transit-tracker/gtfs-realtime": "workspace:*",
