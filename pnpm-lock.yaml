@@ -187,14 +187,14 @@ catalogs:
       specifier: ^1.0.4
       version: 1.0.4
     '@trpc/client':
-      specifier: ^11.36.5
-      version: 11.36.5
+      specifier: ^11.36.6
+      version: 11.36.14
     '@trpc/server':
-      specifier: ^11.36.5
-      version: 11.36.5
+      specifier: ^11.36.6
+      version: 11.36.14
     '@trpc/tanstack-react-query':
-      specifier: ^11.36.5
-      version: 11.36.5
+      specifier: ^11.36.6
+      version: 11.36.14
     '@types/node':
       specifier: ^26.6.11
       version: 26.6.11
@@ -234,8 +234,8 @@ importers:
         specifier: ^3.20.3
         version: 3.20.3
       turbo:
-        specifier: ^2.11.13
-        version: 2.11.13
+        specifier: ^2.11.14
+        version: 2.11.14
       typescript:
         specifier: 'catalog:'
         version: 7.0.2
@@ -243,8 +243,8 @@ importers:
   apps/dartboard:
     dependencies:
       '@tanstack/react-query':
-        specifier: ^5.108.5
-        version: 5.108.5(@types/react@19.3.3)(react@19.3.1)
+        specifier: ^5.108.6
+        version: 5.108.7(@types/react@19.3.3)(react@19.3.1)
       '@transit-tracker/transit-tracker-web-shared':
         specifier: workspace:*
         version: link:../../packages/transit-tracker-web-shared
@@ -332,7 +332,7 @@ importers:
         version: link:../../packages/transit-tracker-utils
       '@trpc/server':
         specifier: 'catalog:'
-        version: 11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)
+        version: 11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)
       dotenv:
         specifier: 'catalog:'
         version: 18.0.10
@@ -377,8 +377,8 @@ importers:
   apps/web:
     dependencies:
       '@tanstack/react-query':
-        specifier: ^5.108.5
-        version: 5.108.5(@types/react@19.3.3)(react@19.3.1)
+        specifier: ^5.108.6
+        version: 5.108.7(@types/react@19.3.3)(react@19.3.1)
       '@transit-tracker/transit-tracker-web-shared':
         specifier: workspace:*
         version: link:../../packages/transit-tracker-web-shared
@@ -657,7 +657,7 @@ importers:
         version: link:../transit-tracker-core
       '@trpc/server':
         specifier: 'catalog:'
-        version: 11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)
+        version: 11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)
       superjson:
         specifier: 'catalog:'
         version: 2.2.7
@@ -697,14 +697,14 @@ importers:
   packages/transit-tracker-web-shared:
     dependencies:
       '@tanstack/react-query':
-        specifier: ^5.108.5
-        version: 5.108.5(@types/react@19.3.3)(react@19.3.1)
+        specifier: ^5.108.6
+        version: 5.108.7(@types/react@19.3.3)(react@19.3.1)
       '@trpc/client':
         specifier: 'catalog:'
-        version: 11.36.5(@trpc/server@11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(typescript@7.0.2)
+        version: 11.36.14(@trpc/server@11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(typescript@7.0.2)
       '@trpc/tanstack-react-query':
         specifier: 'catalog:'
-        version: 11.36.5(@tanstack/react-query@5.108.5(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.5(@trpc/server@11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)
+        version: 11.36.14(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.14(@trpc/server@11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)
       superjson:
         specifier: 'catalog:'
         version: 2.2.7
@@ -717,7 +717,7 @@ importers:
         version: link:../transit-tracker-trpc
       '@trpc/server':
         specifier: 'catalog:'
-        version: 11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)
+        version: 11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.11
@@ -1394,11 +1394,11 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@tanstack/query-core@5.108.5':
-    resolution: {integrity: sha512-jdRxvdXnM+BnmwRtKUjeSeML/Tqi/Nwe4tzMe9OtnQAZNGDe3fi2W2OeC3Tj1v77o5BtOEJQgjMKXVz+OOxKFQ==}
+  '@tanstack/query-core@5.108.7':
+    resolution: {integrity: sha512-xtKF9iDnfshAv9PCytGLAjt7CmZASPhDLa+7CacrrvvAo4ZEMyIlYxM0hcXHsWjoMzbLuPlqcgungQibpaDsyA==}
 
-  '@tanstack/react-query@5.108.5':
-    resolution: {integrity: sha512-LdEDnALG7eaWKJ0qkkdU9RsT7DCsy4p4yepOsGbXETfiwI/mXQej3kwuFBQNDN5iJSC8gpmJB+JBI7nhCPooeg==}
+  '@tanstack/react-query@5.108.7':
+    resolution: {integrity: sha512-vM3UWn7Q+0GYWrYl3ijwJMr6M77tbZfxNZjnsgT2yYAbr3D5jL7JqfLS/yWCICeAc3TWLCIvshTxH0i3+vqL5A==}
     peerDependencies:
       '@types/react': ^18 || ^19
       react: ^18 || ^19
@@ -1409,14 +1409,14 @@ packages:
   '@total-typescript/tsconfig@1.0.4':
     resolution: {integrity: sha512-fO4ctMPGz1kOFOQ4RCPBRBfMy3gDn+pegUfrGyUFRMv/Rd0ZM3/SHH3hFCYG4u6bPLG8OlmOGcBLDexvyr3A5w==}
 
-  '@trpc/client@11.36.5':
-    resolution: {integrity: sha512-DETjl/z3C5qHIwKVmU12nb1CpCw0fRVGfGLK+fLymJBFDY407rowv7YC2jnOW8hUYuguSbVOrYaH8KiD7i5yPw==}
+  '@trpc/client@11.36.14':
+    resolution: {integrity: sha512-VCQ6Yp72Qq23TgpWEUgaWMl2Yn9+XUY5XOemvm9Bb3wG9JwSQiV00hbGS0SkoIol7GtE/ZOcZXIIwXbB7s5fxg==}
     peerDependencies:
-      '@trpc/server': 11.36.5
+      '@trpc/server': 11.36.14
       typescript: '>=5.7.2'
 
-  '@trpc/server@11.36.5':
-    resolution: {integrity: sha512-QLIbkZHFP6MWk3WqAYw3KxAvd5MkxJMyq2TlZ959UpiPM+gl5VJwnn0aYO99yIXbWYF1uep3//HCqqWZXKcdfw==}
+  '@trpc/server@11.36.14':
+    resolution: {integrity: sha512-Q902FJrSXOtBwlUtymT0t5k0RzgZoub+VFdMrV8llJcp8skKUwWsiFwC9BTHryfKV+NaPzdtNl9hQs+gjetJfQ==}
     peerDependencies:
       '@types/aws-lambda': '*'
       '@types/express': '*'
@@ -1436,42 +1436,42 @@ packages:
       next:
         optional: true
 
-  '@trpc/tanstack-react-query@11.36.5':
-    resolution: {integrity: sha512-yInEqMsifnICuLhLAADw6Ym9JV5ci2ddSvwAjnfXugPGpu8tq0M05qwVGMHyQEmTrKkdmcTjuy95ppkyY1AoMg==}
+  '@trpc/tanstack-react-query@11.36.14':
+    resolution: {integrity: sha512-2whRj3TA0CVw2FO/KRt5l2cYonAgOiQ1CM7MKMyoJCkTz961pXi+MjGbThD4nLc9eK49EajAhIuhBLdoeDQk1Q==}
     peerDependencies:
       '@tanstack/react-query': ^5.106.0
-      '@trpc/client': 11.36.5
-      '@trpc/server': 11.36.5
+      '@trpc/client': 11.36.14
+      '@trpc/server': 11.36.14
       react: '>=18.2.0'
       typescript: '>=5.7.2'
 
-  '@turbo/darwin-64@2.11.13':
-    resolution: {integrity: sha512-5IT29i4j55E5O66+la7L8Y46ut7dFaNZqrgUIYYNtcpMt9Ql7aYnSQb/6tZ+prE2AfX1RBCAtRJE41txS2rG3w==}
+  '@turbo/darwin-64@2.11.14':
+    resolution: {integrity: sha512-ti7YYdhZf2RemBVwDAl1fp3GfpnmSX/mT6tfMzAroFhg6r/b4fB+bTUGLCH8sHDe4Bg2uy91mM4ASsrc84NDRg==}
     cpu: [x64]
     os: [darwin]
 
-  '@turbo/darwin-arm64@2.11.13':
-    resolution: {integrity: sha512-YFJPayVNlhSPRIZSeERiZYGKKqPs6N6qGhim8J3GtBdv5ZjUNF1ixfnAAyCVTqFEnMSkn1W7F0Y07kca8EjWsg==}
+  '@turbo/darwin-arm64@2.11.14':
+    resolution: {integrity: sha512-4kT3JrXkyn9DHvBmwkFJBxN1uz83cXoHl/JSlwyi2QADpVhb63Wj8ItRFNssOQcIl5siU44EL0eiXz7JIBQrng==}
     cpu: [arm64]
     os: [darwin]
 
-  '@turbo/linux-64@2.11.13':
-    resolution: {integrity: sha512-R5RIQflV4ffBDNuUwjmtmzIr6Y2UeyeeHTtultYF7cnFn3tG1RZ4GRBlpjUhHB6JxuR7l1B450hlbzdtlD3ghg==}
+  '@turbo/linux-64@2.11.14':
+    resolution: {integrity: sha512-AqmDeAQy8w4ABe4PQ9letFbE6OW/2VZu+O6yG9mxTPoXtc4kMR3sG6k4oJnzrt01bc7S5csVgxL80zqbp8NMOA==}
     cpu: [x64]
     os: [android, linux]
 
-  '@turbo/linux-arm64@2.11.13':
-    resolution: {integrity: sha512-AwV8pVO/cH/lwx1B7SGfzUA/3e6vmPaygFp9NOSRESs6t3Wr63zrBuXlluDogAOIxIMlHDB2ZbBueDsBnQxh2Q==}
+  '@turbo/linux-arm64@2.11.14':
+    resolution: {integrity: sha512-iOWbqKASlqtE0hvOAgvdxZkAeC/oeZIzkGNpwjXFHZh+VpGo83PkB5e+LHY04f0/0xxOfCTD75fQ4QCKjGk6Mw==}
     cpu: [arm64]
     os: [android, linux]
 
-  '@turbo/windows-64@2.11.13':
-    resolution: {integrity: sha512-PGXYTaFaN3FZloe4RffNGJmfB+TIWlqQgKK1PVyKwPN+PUzxGa+byxHBWFHredMaVbnUc6L/F6/QR4iHyM/wug==}
+  '@turbo/windows-64@2.11.14':
+    resolution: {integrity: sha512-Yg1b0RZLzcahJiaJKkYdPkFzZjrNBoffe+3moSXsXlHQQD5SW7hrn6xLhwtRdUCjK3wmQbaM9Dt/vKoNun2O5Q==}
     cpu: [x64]
     os: [win32]
 
-  '@turbo/windows-arm64@2.11.13':
-    resolution: {integrity: sha512-YdRHWstBUHWt/eChOEM4f9LT0dPiWK5SNgtV77bLCr3JNke9M5E7metqelNYj+tXe36dH0BZrk2CMnFlWqHKng==}
+  '@turbo/windows-arm64@2.11.14':
+    resolution: {integrity: sha512-jPN+YTn5XkP7OY8Wh2qhdbF4XuBCFjIJDAwse2Vp3hHVCxGnosnKYr4bf7Mm1qECxWdeipFObb9WMhA3fvhEAA==}
     cpu: [arm64]
     os: [win32]
 
@@ -2443,8 +2443,8 @@ packages:
     engines: {node: '>=18.0.0'}
     hasBin: true
 
-  turbo@2.11.13:
-    resolution: {integrity: sha512-2EZ8StW6tqaj71HGF60oUOmJrPQHidmZ5dcwv2VORofya9JthVrfZhxbzRMx/QxjPwYi754i2h5RFsZSDzpnaQ==}
+  turbo@2.11.14:
+    resolution: {integrity: sha512-Gbr1JioMrSQDTDOsDiyTslb5SHtmsoG51U9N10umeX/in6wvQL0Ph978WyMR1e4nc6L9j/xPFLdq/wMJRuEHbw==}
     hasBin: true
 
   type-detect@4.0.8:
@@ -3185,53 +3185,53 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)
 
-  '@tanstack/query-core@5.108.5': {}
+  '@tanstack/query-core@5.108.7': {}
 
-  '@tanstack/react-query@5.108.5(@types/react@19.3.3)(react@19.3.1)':
+  '@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
-      '@tanstack/query-core': 5.108.5
+      '@tanstack/query-core': 5.108.7
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.3
 
   '@total-typescript/tsconfig@1.0.4': {}
 
-  '@trpc/client@11.36.5(@trpc/server@11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(typescript@7.0.2)':
+  '@trpc/client@11.36.14(@trpc/server@11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(typescript@7.0.2)':
     dependencies:
-      '@trpc/server': 11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)
+      '@trpc/server': 11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)
       typescript: 7.0.2
 
-  '@trpc/server@11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)':
+  '@trpc/server@11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)':
     dependencies:
       typescript: 7.0.2
     optionalDependencies:
       '@types/ws': 8.18.2
       fastify: 5.12.8
 
-  '@trpc/tanstack-react-query@11.36.5(@tanstack/react-query@5.108.5(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.5(@trpc/server@11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)':
+  '@trpc/tanstack-react-query@11.36.14(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.14(@trpc/server@11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)':
     dependencies:
-      '@tanstack/react-query': 5.108.5(@types/react@19.3.3)(react@19.3.1)
-      '@trpc/client': 11.36.5(@trpc/server@11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(typescript@7.0.2)
-      '@trpc/server': 11.36.5(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)
+      '@tanstack/react-query': 5.108.7(@types/react@19.3.3)(react@19.3.1)
+      '@trpc/client': 11.36.14(@trpc/server@11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2))(typescript@7.0.2)
+      '@trpc/server': 11.36.14(@types/ws@8.18.2)(fastify@5.12.8)(typescript@7.0.2)
       react: 19.3.1
       typescript: 7.0.2
 
-  '@turbo/darwin-64@2.11.13':
+  '@turbo/darwin-64@2.11.14':
     optional: true
 
-  '@turbo/darwin-arm64@2.11.13':
+  '@turbo/darwin-arm64@2.11.14':
     optional: true
 
-  '@turbo/linux-64@2.11.13':
+  '@turbo/linux-64@2.11.14':
     optional: true
 
-  '@turbo/linux-arm64@2.11.13':
+  '@turbo/linux-arm64@2.11.14':
     optional: true
 
-  '@turbo/windows-64@2.11.13':
+  '@turbo/windows-64@2.11.14':
     optional: true
 
-  '@turbo/windows-arm64@2.11.13':
+  '@turbo/windows-arm64@2.11.14':
     optional: true
 
   '@types/chai@5.2.3':
@@ -4077,14 +4077,14 @@ snapshots:
     optionalDependencies:
       fsevents: 2.3.3
 
-  turbo@2.11.13:
+  turbo@2.11.14:
     optionalDependencies:
-      '@turbo/darwin-64': 2.11.13
-      '@turbo/darwin-arm64': 2.11.13
-      '@turbo/linux-64': 2.11.13
-      '@turbo/linux-arm64': 2.11.13
-      '@turbo/windows-64': 2.11.13
-      '@turbo/windows-arm64': 2.11.13
+      '@turbo/darwin-64': 2.11.14
+      '@turbo/darwin-arm64': 2.11.14
+      '@turbo/linux-64': 2.11.14
+      '@turbo/linux-arm64': 2.11.14
+      '@turbo/windows-64': 2.11.14
+      '@turbo/windows-arm64': 2.11.14
 
   type-detect@4.0.8: {}
 
