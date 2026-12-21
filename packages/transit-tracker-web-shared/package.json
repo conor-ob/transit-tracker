@@ -16,7 +16,7 @@
     "typecheck": "tsc --noEmit true"
   },
   "dependencies": {
-    "@tanstack/react-query": "^5.108.6",
+    "@tanstack/react-query": "^5.108.7",
     "@trpc/client": "catalog:",
     "@trpc/tanstack-react-query": "catalog:",
     "superjson": "catalog:"

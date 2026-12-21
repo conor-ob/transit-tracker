@@ -4,7 +4,7 @@
   "engines": {
     "node": ">=26"
   },
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "clean": "turbo clean && git clean -xdf node_modules",
     "db:up": "docker compose up -d --wait",
@@ -25,8 +25,8 @@
     "start": "turbo start"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "railway": "^3.20.3",
+    "@biomejs/biome": "2.6.11",
+    "railway": "^3.22.0",
     "turbo": "^2.11.14",
     "typescript": "catalog:"
   }
