@@ -12,7 +12,7 @@
     "start": "node dist/index.mjs"
   },
   "dependencies": {
-    "@fastify/rate-limit": "^11.3.0",
+    "@fastify/rate-limit": "^11.3.1",
     "@fastify/websocket": "^11.3.8",
     "@mgcrea/fastify-request-logger": "^1.9.1",
     "@mgcrea/pino-pretty-compact": "^1.6.0",
